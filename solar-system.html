@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Solar System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Our Solar System</h1>
+        <div class="solar-system">
+            <!-- Sun -->
+            <div class="sun">
+                <div class="sun-core"></div>
+            </div>
+            
+            <!-- Mercury Orbit -->
+            <div class="orbit mercury-orbit">
+                <div class="planet mercury">
+                    <span class="planet-name">Mercury</span>
+                </div>
+            </div>
+            
+            <!-- Venus Orbit -->
+            <div class="orbit venus-orbit">
+                <div class="planet venus">
+                    <span class="planet-name">Venus</span>
+                </div>
+            </div>
+            
+            <!-- Earth Orbit -->
+            <div class="orbit earth-orbit">
+                <div class="planet earth">
+                    <div class="moon-orbit">
+                        <div class="moon"></div>
+                    </div>
+                    <span class="planet-name">Earth</span>
+                </div>
+            </div>
+            
+            <!-- Mars Orbit -->
+            <div class="orbit mars-orbit">
+                <div class="planet mars">
+                    <span class="planet-name">Mars</span>
+                </div>
+            </div>
+            
+            <!-- Jupiter Orbit -->
+            <div class="orbit jupiter-orbit">
+                <div class="planet jupiter">
+                    <span class="planet-name">Jupiter</span>
+                </div>
+            </div>
+            
+            <!-- Saturn Orbit -->
+            <div class="orbit saturn-orbit">
+                <div class="planet saturn">
+                    <div class="saturn-rings">
+                        <div class="ring ring1"></div>
+                        <div class="ring ring2"></div>
+                        <div class="ring ring3"></div>
+                    </div>
+                    <span class="planet-name">Saturn</span>
+                </div>
+            </div>
+            
+            <!-- Uranus Orbit -->
+            <div class="orbit uranus-orbit">
+                <div class="planet uranus">
+                    <span class="planet-name">Uranus</span>
+                </div>
+            </div>
+            
+            <!-- Neptune Orbit -->
+            <div class="orbit neptune-orbit">
+                <div class="planet neptune">
+                    <span class="planet-name">Neptune</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <button id="pauseBtn">Pause Animation</button>
+            <button id="speedBtn">Toggle Speed</button>
+        </div>
+        
+        <div class="info">
+            <p>Click on any planet to learn more about it!</p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
